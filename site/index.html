@@ -171,6 +171,14 @@
       text-wrap: pretty;
     }
 
+    .dp-project-header .download-note {
+      font-size: 0.85rem;
+    }
+
+    .download-note a {
+      color: var(--blue);
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -368,15 +376,6 @@
       margin: 0 0 12px;
     }
 
-    pre {
-      margin: 0 0 12px;
-      padding: 12px 14px;
-      background: var(--paper-soft);
-      border: 1px solid var(--rule);
-      white-space: pre-wrap;
-      overflow-wrap: anywhere;
-    }
-
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 0.8rem;
@@ -518,8 +517,9 @@
     <main id="main">
       <div class="dp-project-header">
         <h1>Papel</h1>
-        <a class="btn" href="https://github.com/danielpradilla/papel#build-and-run">Build from source</a>
+        <a class="btn" href="https://github.com/danielpradilla/papel/releases/latest/download/Papel.dmg">Download for Mac</a>
         <p>Papel is a Mac menu bar app that adjusts display colors, brightness and paper texture on a schedule or by hand.</p>
+        <p class="download-note">macOS 14 or later · Apple Silicon and Intel · Not notarized. <a href="#install">First-launch instructions</a></p>
       </div>
 
       <section class="preview" aria-label="Simulated preview">
@@ -598,14 +598,12 @@
           </ul>
         </section>
 
-        <section class="build" aria-labelledby="build-title">
-          <h2 id="build-title">Build and run</h2>
-          <p>Papel is available as source code only. You need macOS 14 or later and the Swift compiler from Xcode or the Command Line Tools.</p>
-          <pre><code>git clone https://github.com/danielpradilla/papel.git
-cd papel
-make check
-open Papel.app</code></pre>
-          <p><code>make check</code> builds the app and runs its tests. The <a href="https://github.com/danielpradilla/papel#build-and-run">repository has the full instructions</a>.</p>
+        <section class="build" aria-labelledby="install">
+          <h2 id="install">Install and open Papel</h2>
+          <p>Open <code>Papel.dmg</code> and drag Papel to Applications. Eject the disk image, then open Papel from Applications. Look for the paper icon in the menu bar, not the Dock.</p>
+          <p>This build has a local signature, not an Apple Developer ID signature. Apple has not notarized it, so macOS may block the first launch.</p>
+          <p>If you trust the download from <a href="https://github.com/danielpradilla/papel/releases">Papel’s GitHub Releases</a>, go to System Settings → Privacy &amp; Security after trying to open it. Click Open Anyway and confirm. Do not ignore a malware or damaged-app alert.</p>
+          <p><a href="https://support.apple.com/en-us/102445">Apple’s security guidance</a> · <a href="https://github.com/danielpradilla/papel#build-and-run">Build from source</a></p>
         </section>
       </div>
     </main>
