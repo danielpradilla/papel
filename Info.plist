@@ -4,9 +4,10 @@
 <key>CFBundleExecutable</key><string>Papel</string>
 <key>CFBundleIdentifier</key><string>info.danielpradilla.Papel</string>
 <key>CFBundleName</key><string>Papel</string>
+<key>CFBundleIconFile</key><string>Papel.icns</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.0</string>
-<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0.1</string>
+<key>CFBundleVersion</key><string>2</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>LSUIElement</key><true/>
 <key>NSHighResolutionCapable</key><true/>
